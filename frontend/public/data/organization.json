@@ -1,0 +1,70 @@
+{
+  "advisors": [
+    {
+      "name": "Gabriel Grill",
+      "email": "gabriel.grill@it-u.at"
+    },
+    {
+      "name": "Hsuvas Borkakoty",
+      "email": "hsuvas.borkakoty@it-u.at"
+    }
+  ],
+  "intro": "ISRC-2026 is organised by students in five teams. Each team has a coordinator, a deputy and named task owners.",
+  "teams": [
+    {
+      "slug": "communications",
+      "name": "Communications & Audience Engagement",
+      "responsibilities": [
+        "Announcements and invitations",
+        "Internal updates",
+        "Fair participation and polls",
+        "Audience questions and feedback (Q&A)"
+      ],
+      "members": []
+    },
+    {
+      "slug": "logistics",
+      "name": "Logistics & Operations",
+      "responsibilities": [
+        "Room, AV and run sheet",
+        "Signage and timekeeping",
+        "Print / display and backups",
+        "Transition procedures"
+      ],
+      "members": []
+    },
+    {
+      "slug": "accessibility",
+      "name": "Accessibility & Inclusion",
+      "responsibilities": [
+        "Accessibility guidelines",
+        "Readability and accessibility checks for website, PDFs, slides and space",
+        "Inclusive moderation",
+        "Alternative ways to participate"
+      ],
+      "members": []
+    },
+    {
+      "slug": "documentation",
+      "name": "Documentation, Design & Proceedings",
+      "responsibilities": [
+        "Website and visual identity",
+        "Templates",
+        "Photo and recording consent",
+        "Proceedings: collection, consistency and recap"
+      ],
+      "members": []
+    },
+    {
+      "slug": "program",
+      "name": "Program, Review & Session Chairs",
+      "responsibilities": [
+        "Review allocation and conflicts of interest",
+        "Review form and workflow",
+        "Panel coordination",
+        "Schedule and chairing"
+      ],
+      "members": []
+    }
+  ]
+}

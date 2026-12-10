@@ -1,0 +1,122 @@
+{
+  "intro": "ISRC-2026 invites extended abstracts from student research teams of all specializations. An extended abstract is a short but complete description of a contribution: it states a problem, explains what the team plans to do, reports what it expects to find, and says what that means. One team member submits on behalf of the team and lists all authors.",
+  "format": [
+    {
+      "requirement": "Length",
+      "rule": "Maximum 1,500 words. Everything except references counts, including the abstract and figure captions."
+    },
+    {
+      "requirement": "Pages",
+      "rule": "At least 2 pages in the two-column template. References may continue onto extra pages."
+    },
+    {
+      "requirement": "Template",
+      "rule": "ACL style files",
+      "url": "https://github.com/acl-org/acl-style-files"
+    },
+    {
+      "requirement": "Formatting guide",
+      "rule": "ACL formatting guidelines",
+      "url": "https://github.com/acl-org/acl-style-files/blob/master/formatting.md"
+    },
+    {
+      "requirement": "Submission",
+      "rule": "Via EasyChair, by one author on behalf of the team."
+    },
+    {
+      "requirement": "Review model",
+      "rule": "Single-anonymised: reviewers know the authors; authors do not learn who reviewed their paper."
+    }
+  ],
+  "structure": [
+    {
+      "section": "Abstract",
+      "purpose": "A short summary of the whole contribution."
+    },
+    {
+      "section": "Introduction",
+      "purpose": "The problem, why it matters, how you address it, and your expected contribution."
+    },
+    {
+      "section": "Background / Related Work",
+      "purpose": "How the work is situated in ongoing academic conversations."
+    },
+    {
+      "section": "Approach / Method",
+      "purpose": "The approach and method, and how validity is ensured."
+    },
+    {
+      "section": "Expected Results / Contribution",
+      "purpose": "What you expect to find and create."
+    },
+    {
+      "section": "Discussion / Conclusion",
+      "purpose": "What the results mean, open questions, and relevance to other fields."
+    },
+    {
+      "section": "Limitations",
+      "purpose": "The limitations of your approach."
+    }
+  ],
+  "guidelines": [
+    {
+      "title": "Lead with the problem",
+      "text": "Say what problem you address, why it matters and who is affected."
+    },
+    {
+      "title": "State your contribution early",
+      "text": "By the end of the introduction a reader should know what you did and what you found."
+    },
+    {
+      "title": "Define technical terms",
+      "text": "Define terms at first use and spell out every acronym once."
+    },
+    {
+      "title": "Give intuition early",
+      "text": "Leave out details that only specialists need."
+    },
+    {
+      "title": "Write self-explanatory figures",
+      "text": "Each caption should say what the reader should notice."
+    },
+    {
+      "title": "Interpret every key result",
+      "text": "After each important number, say what it means."
+    },
+    {
+      "title": "Connect to other fields",
+      "text": "Link your work to other disciplines where you can."
+    }
+  ],
+  "checklist": [
+    "At most 1,500 words, references excluded",
+    "At least 2 pages in the unchanged ACL template",
+    "The first paragraph states the problem and why it matters",
+    "The contribution is stated by the end of the introduction",
+    "Every technical term is defined and every caption says what to notice",
+    "A reader from another specialization can say what you did and why it matters",
+    "All authors are listed and any use of generative AI is disclosed"
+  ],
+  "presenting": {
+    "intro": "Accepted work is presented on conference day in one or more of the following formats. Every team member takes part, including in the poster session.",
+    "formats": [
+      {
+        "title": "Oral presentation",
+        "text": "One or two team members present the work in about 7 minutes, with slides."
+      },
+      {
+        "title": "A0 poster",
+        "text": "Portrait or landscape, based on the final paper, and understandable to a visitor from another specialization at a glance."
+      },
+      {
+        "title": "Panel",
+        "text": "A moderated discussion that develops a shared question. Teams propose themes together."
+      },
+      {
+        "title": "Workshop",
+        "text": "A structured activity in which the audience participates."
+      }
+    ],
+    "note": "Approximately three panels or workshops are planned, depending on the final number of teams. The Program & Review team coordinates scheduling."
+  }
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "id": "reviews",
+    "title": "Review policy",
+    "status": "published",
+    "intro": "Every submission is peer-reviewed by conference participants. Reviews are meant to help authors improve their work.",
+    "points": [
+      {
+        "title": "Single-anonymised",
+        "text": "Reviewers know the authors. The identities of reviewers are not disclosed to authors."
+      },
+      {
+        "title": "Individual reviews",
+        "text": "Each review is written individually. The Program & Review team assigns papers and ensures that every paper receives at least one review from a different specialization."
+      },
+      {
+        "title": "Conflicts of interest",
+        "text": "Nobody reviews the work of their own team."
+      },
+      {
+        "title": "Your own judgment",
+        "text": "Generative AI must not be used for tasks that involve judgment, including writing reviews."
+      }
+    ],
+    "listTitle": "A review contains",
+    "list": [
+      "Summary: the paper’s contribution in 2–3 sentences, in the reviewer’s own words",
+      "Strengths: what works well",
+      "Weaknesses: ranked, most important first, without listing every small issue",
+      "Suggested changes: a concrete fix for each problem, with the reason it would help"
+    ]
+  },
+  {
+    "id": "author-response",
+    "title": "Author response",
+    "status": "published",
+    "intro": "After the reviews, each team submits one written response to all reviews of its paper.",
+    "points": [
+      {
+        "title": "Correct and commit",
+        "text": "Correct factual misunderstandings and list the changes the team will make."
+      },
+      {
+        "title": "Explain",
+        "text": "Explain any suggestion the team will not adopt."
+      },
+      {
+        "title": "Quote the reviews",
+        "text": "Quote the relevant passages from the reviews directly and give the response below each quote."
+      },
+      {
+        "title": "Format",
+        "text": "The response lists the names of all team members and is at least 200 words long, including quotes."
+      }
+    ]
+  },
+  {
+    "id": "generative-ai",
+    "title": "Generative AI policy",
+    "status": "published",
+    "intro": "Authors are encouraged not to generate the text of their paper. Generative AI tools may be used as aids when creating the paper, poster and presentation, provided their use is disclosed.",
+    "points": [
+      {
+        "title": "Disclose",
+        "text": "Add a short statement at the end of the paper naming each tool and what it was used for."
+      },
+      {
+        "title": "Stay responsible",
+        "text": "Authors remain fully responsible for everything they submit, including the accuracy of claims and the existence of every reference."
+      },
+      {
+        "title": "No AI for judgment",
+        "text": "Do not use generative AI for tasks that involve judgment, including reviews and the interpretation or discussion in a paper."
+      }
+    ]
+  },
+  {
+    "id": "accessibility",
+    "title": "Accessibility and inclusion",
+    "status": "in-preparation",
+    "intro": "ISRC-2026 aims to be accessible to everyone who wants to take part, as speaker, author or audience.",
+    "points": [
+      {
+        "title": "Accessible materials",
+        "text": "The Accessibility & Inclusion team checks the readability and accessibility of the website, PDFs, slides and the venue."
+      },
+      {
+        "title": "Inclusive moderation",
+        "text": "Sessions are moderated so that everyone can take part."
+      },
+      {
+        "title": "Alternative participation",
+        "text": "Alternative ways to participate are offered where needed. If you need an accommodation, contact the organizers."
+      }
+    ],
+    "note": "Detailed accessibility guidelines will be published here before the conference."
+  },
+  {
+    "id": "recording",
+    "title": "Photography and recording",
+    "status": "in-preparation",
+    "intro": "Consent procedures for photos and recordings at the conference are being prepared by the Documentation team.",
+    "points": [],
+    "note": "The procedure will be published here before the conference."
+  }
+]

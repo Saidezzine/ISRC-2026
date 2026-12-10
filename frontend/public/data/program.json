@@ -1,0 +1,22 @@
+{
+  "published": false,
+  "date": "2027-02-03",
+  "dateLabel": "Wednesday, 3 February 2027",
+  "publishTarget": "31 January 2027",
+  "intro": "The conference day combines oral presentations, a poster session, and panels and workshops. The detailed programme will be published here once the accepted contributions and sessions are confirmed.",
+  "overview": [
+    {
+      "title": "Oral presentations",
+      "text": "Short talks of about 7 minutes by every contributing team."
+    },
+    {
+      "title": "Poster session",
+      "text": "Every team presents an A0 poster and discusses it with visitors."
+    },
+    {
+      "title": "Panels and workshops",
+      "text": "Approximately three thematic panels or participatory workshops."
+    }
+  ],
+  "slots": []
+}

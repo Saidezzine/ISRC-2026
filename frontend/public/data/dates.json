@@ -1,0 +1,35 @@
+{
+  "note": "All deadlines are 23:59 CET (Europe/Vienna) unless stated otherwise.",
+  "items": [
+    {
+      "date": "2026-12-07",
+      "label": "7 Dec 2026",
+      "milestone": "Extended abstract submission deadline"
+    },
+    {
+      "date": "2026-12-14",
+      "label": "14 Dec 2026",
+      "milestone": "Reviews due"
+    },
+    {
+      "date": "2027-01-10",
+      "label": "10 Jan 2027",
+      "milestone": "Author responses due"
+    },
+    {
+      "date": "2027-01-24",
+      "label": "24 Jan 2027",
+      "milestone": "Revised papers and A0 posters (PDF) due"
+    },
+    {
+      "date": "2027-01-31",
+      "label": "31 Jan 2027",
+      "milestone": "Programme and proceedings published (target)"
+    },
+    {
+      "date": "2027-02-03",
+      "label": "3 Feb 2027",
+      "milestone": "Conference day"
+    }
+  ]
+}

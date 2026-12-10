@@ -1,0 +1,44 @@
+[
+  {
+    "id": "cfp-open",
+    "until": "2026-12-07",
+    "label": "Call for papers open",
+    "detail": "Extended abstracts are due on 7 December 2026."
+  },
+  {
+    "id": "review",
+    "until": "2026-12-14",
+    "label": "Peer review in progress",
+    "detail": "Reviews are due on 14 December 2026."
+  },
+  {
+    "id": "response",
+    "until": "2027-01-10",
+    "label": "Author response period",
+    "detail": "Author responses are due on 10 January 2027."
+  },
+  {
+    "id": "revision",
+    "until": "2027-01-24",
+    "label": "Revision period",
+    "detail": "Revised papers and A0 posters are due on 24 January 2027."
+  },
+  {
+    "id": "programme",
+    "until": "2027-02-02",
+    "label": "Programme and proceedings",
+    "detail": "The final programme is published here by 31 January 2027."
+  },
+  {
+    "id": "conference",
+    "until": "2027-02-03",
+    "label": "Conference day",
+    "detail": "ISRC-2026 takes place today."
+  },
+  {
+    "id": "after",
+    "until": null,
+    "label": "Conference concluded",
+    "detail": "Thank you to everyone who contributed to ISRC-2026."
+  }
+]
