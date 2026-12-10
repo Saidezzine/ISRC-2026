@@ -1,0 +1,8 @@
+{
+  "name": "isrc-2026",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./frontend/dist/frontend/browser",
+    "not_found_handling": "single-page-application"
+  }
+}
