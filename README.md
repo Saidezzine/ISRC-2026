@@ -94,18 +94,26 @@ git remote add origin https://github.com/<your-user>/<your-repo>.git
 git push -u origin main
 ```
 
-### 2. Cloudflare Pages (recommended)
+### 2. Cloudflare (recommended)
 
-1. dash.cloudflare.com → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**, pick the repository.
-2. Build settings:
-   - **Build command:** `cd frontend && npm ci && npm run build`
-   - **Build output directory:** `frontend/dist/frontend/browser`
-   - **Environment variable:** `NODE_VERSION` = `22`
-3. **Save and Deploy.** You get a free `https://<project>.pages.dev` address.
+The repository contains `wrangler.jsonc`, which tells Cloudflare to serve `frontend/dist/frontend/browser`
+as a single-page app. In Cloudflare: **Workers & Pages → Create → Import a repository** and pick your repo, then:
 
-Netlify works the same way (Add new site → Import from Git): use the same build command,
-the same **publish directory** and the same `NODE_VERSION` variable.
-The file `frontend/public/_redirects` makes deep links such as `/policies` work on both.
+| Field | Value |
+|---|---|
+| Build command | `cd frontend && npm ci && npm run build` |
+| Deploy command | `npx wrangler deploy` |
+| Environment variable | `NODE_VERSION` = `22` |
+
+The `name` in `wrangler.jsonc` must match the project name shown in Cloudflare. If you chose another name, change it there.
+
+**Common mistake:** putting the build command into the *Deploy command* field. The build then succeeds but nothing is
+uploaded, and the site shows Cloudflare's default "Hello world" page.
+
+If you use the older **Pages** flow instead (Create → Pages → Connect to Git), set the build command above and the
+output directory `frontend/dist/frontend/browser`, and leave `wrangler.jsonc` unused.
+Netlify reads `netlify.toml` (build settings and the redirect that makes deep links such as `/policies` work).
+Do not add a `_redirects` file: Cloudflare rejects `/* /index.html 200` as an infinite loop.
 
 ### 3. Updating the site
 

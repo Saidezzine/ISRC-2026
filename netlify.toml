@@ -1,0 +1,12 @@
+# Only used if you deploy on Netlify (Cloudflare ignores this file).
+[build]
+  command = "cd frontend && npm ci && npm run build"
+  publish = "frontend/dist/frontend/browser"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
